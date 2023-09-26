@@ -1,0 +1,2 @@
+In this lab I worked on building a small enterprise network and this will serve as the foundation of future labs. This environment is very similar but allows remote access and leverages the VMWare vSphere product.  I will also become familiar with the lab environment and Configure my own firewall that separates my student local area network from the other students in the class (SYS255-WAN). I also Configured a single Windows 10 Workstation to communicate with the Internet.
+
